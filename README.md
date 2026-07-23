@@ -54,6 +54,15 @@ npm install
 ```bash
 cp .env.example .env
 ```
+### Konfigurasi Database
+
+Edit file `.env` lalu sesuaikan database MySQL.
+
+```env
+DB_DATABASE=bananamart
+DB_USERNAME=root
+DB_PASSWORD=
+```
 
 ### Generate Key
 
@@ -89,28 +98,61 @@ Password : 12345678
 
 ## Login
 
-*(Tambahkan screenshot di sini)*
+![Login](screenshots/login.png)
+
+## Verifikasi Email
+
+![Resend Email](screenshots/verify-email.png)
 
 ## Dashboard
 
-*(Tambahkan screenshot di sini)*
+![Dashboard](screenshots/dashboard.png)
 
 ## CRUD
 
-*(Tambahkan screenshot di sini)*
+### Kategori
+![Kategori](screenshots/kategori.png)
+
+### Supplier
+![Supplier](screenshots/supplier.png)
+
+### Produk
+![Produk](screenshots/produk.png)
+
+### Pembelian
+![Pembelian](screenshots/pembelian.png)
+
+### Penjualan
+![Penjualan](screenshots/penjualan.png)
+
+### Manajemen User
+![User](screenshots/users.png)
 
 ## REST API
 
-*(Tambahkan screenshot Postman di sini)*
+![REST API](screenshots/api-supplier.png)
+![REST API](screenshots/api-categories.png)
+![REST API](screenshots/products.png)
 
-## Hak Akses Admin & User
+## Hak Akses
 
-*(Tambahkan screenshot di sini)*
+### Admin
+![Admin](screenshots/admin.png)
 
-## Responsive Desktop & Mobile
+### User
+![User](screenshots/user.png)
 
-*(Tambahkan screenshot di sini)*
+## Responsive
 
-## Export PDF / Excel
+### Desktop
+![Desktop](screenshots/desktop.png)
 
-*(Tambahkan screenshot di sini)*
+### Mobile
+![Mobile](screenshots/mobile.png)
+
+## Export PDF
+
+![PDF](screenshots/pdf-pembelian.png)
+![PDF](screenshots/pdf-penjualan.png)
+![PDF](screenshots/laporan-pembelian.png)
+![PDF](screenshots/laporan-penjualan.png)
